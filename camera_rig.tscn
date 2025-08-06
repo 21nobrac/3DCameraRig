@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://co1lc6ligkpng"]
+
+[ext_resource type="Script" uid="uid://b7ah8gok34i65" path="res://CameraRig.cs" id="1_0vvw7"]
+
+[node name="CameraRig" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00414062, 1.19209e-07, 0.0041554)
+script = ExtResource("1_0vvw7")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+current = true
